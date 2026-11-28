@@ -111,5 +111,6 @@ Merchant-category tagging, an iCal export of upcoming charges, a "cancel this" c
 [MIT](LICENSE)
 
 ## Suggested GitHub topics
+//Author: Siddhi 
 
 `fintech` `personal-finance` `subscription-tracker` `fastapi` `python` `pattern-detection` `csv` `data-analysis` `vanilla-js` `privacy-first`
